@@ -21,7 +21,7 @@ jobs:
       id-token: write
 
   release-to-github-and-bump:
-    uses: gardener/cc-utils/.github/workflows/release.yaml@4ec1c0aae7973e1679db35760942b9271a64c208 # 1.2887.0
+    uses: gardener/cc-utils/.github/workflows/release.yaml@e4c03adb1925814693db7e16a439c3f297ac7f6c # 1.2892.0
     needs:
       - build
     with:
